@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "skills": {
+    "openclaw-cli": {
+      "version": "1.0.0",
+      "installedAt": 1775464138807
+    },
+    "openclaw-ops-guardrails": {
+      "version": "0.1.1",
+      "installedAt": 1775464154021
+    },
+    "openclaw-troubleshoot-cn": {
+      "version": "1.0.1",
+      "installedAt": 1775464162759
+    },
+    "openclaw-error-fix": {
+      "version": "1.1.0",
+      "installedAt": 1775473214854
+    },
+    "openclaw-power-ops": {
+      "version": "1.0.0",
+      "installedAt": 1775473224071
+    },
+    "voice-call": {
+      "version": "0.1.0",
+      "installedAt": 1775503995156
+    }
+  }
+}
